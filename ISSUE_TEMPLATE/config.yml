@@ -1,0 +1,12 @@
+contact_links:
+  - name: Plugin or theme report
+    url: https://github.com/playnux-launcher/Playnux/issues/new?template=plugin_report.md
+    about: Report a concern with an official catalog package.
+
+default_repository_issue_templates:
+  - bug_report
+
+available_repository_issue_templates:
+  - bug_report
+  - feature_request
+  - plugin_report
