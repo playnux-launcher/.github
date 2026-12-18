@@ -2,8 +2,8 @@
 name: Plugin or theme report
 about: Report a concern with a package in the official catalog
 title: "[Plugin report] "
+type: Bug
 assignees: ''
-priority: normal
 ---
 
 ### Package details

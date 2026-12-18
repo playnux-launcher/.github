@@ -3,8 +3,8 @@ name: Suggestion
 about: Propose a Playnux improvement
 title: "[Suggestion] "
 labels: enhancement
+type: Feature
 assignees: ''
-priority: normal
 ---
 
 ### Suggestion

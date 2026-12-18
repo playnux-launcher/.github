@@ -3,8 +3,8 @@ name: Bug report
 about: Report a Playnux bug with system details and recent app errors
 title: "[Bug] "
 labels: bug
+type: Bug
 assignees: ''
-priority: high
 ---
 
 ### What happened?
