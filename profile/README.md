@@ -13,11 +13,11 @@
 
 Playnux brings your games together on Linux. Browse your library in list, grid, or Big Picture mode, launch installed games, and see community compatibility reports alongside their artwork and trailers.
 
-![Playnux game details](Playnux/docs/screenshots/details.png)
+![Playnux game details](https://raw.githubusercontent.com/playnux-launcher/Playnux/main/docs/screenshots/details.png)
 
 | Cover grid | Big Picture |
 | --- | --- |
-| ![Cover grid](Playnux/docs/screenshots/grid.png) | ![Big Picture](Playnux/docs/screenshots/big-picture.png) |
+| ![Cover grid](https://raw.githubusercontent.com/playnux-launcher/Playnux/main/docs/screenshots/grid.png) | ![Big Picture](https://raw.githubusercontent.com/playnux-launcher/Playnux/main/docs/screenshots/big-picture.png) |
 
 ## What it does
 
